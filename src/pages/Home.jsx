@@ -148,63 +148,18 @@ export default function Home() {
       {/* Tech Stack */}
       <section className="section tech-section">
         <h2 className="section-center-title">Tecnologias Utilizadas</h2>
-        <div className="tech-grid">
+        <div className="tech-pills-row">
           {[
-            {
-              name: 'React',
-              year: '2013',
-              logo: '⚛️',
-              color: '#61dafb',
-              desc: 'Criada pelo Facebook em 2013, React revolucionou o desenvolvimento frontend com seu modelo de componentes e Virtual DOM. Hoje é a biblioteca JavaScript mais popular do mundo, usada por Netflix, Instagram e Airbnb.',
-            },
-            {
-              name: 'Vite',
-              year: '2020',
-              logo: '⚡',
-              color: '#f0a500',
-              desc: 'Lançado por Evan You (criador do Vue.js) em 2020, Vite trouxe uma nova era no build de frontends. Usando ES Modules nativos, oferece hot reload instantâneo e builds até 100x mais rápidas que o Webpack.',
-            },
-            {
-              name: 'React Router',
-              year: '2014',
-              logo: '🛣️',
-              color: '#ca8a04',
-              desc: 'Desde 2014 é o padrão de navegação para apps React. Permite criar SPAs (Single Page Applications) com rotas declarativas, navegação dinâmica e histórico de browser — sem recarregar a página.',
-            },
-            {
-              name: 'JavaScript ES2024',
-              year: '1995',
-              logo: '🟨',
-              color: '#f7df1e',
-              desc: 'A linguagem da web desde 1995, criada por Brendan Eich em apenas 10 dias na Netscape. Hoje, com ES2024, conta com Promises, async/await, módulos e muito mais — rodando em bilhões de dispositivos.',
-            },
-            {
-              name: 'CSS3 / Glassmorphism',
-              year: '2011',
-              logo: '🎨',
-              color: '#e879f9',
-              desc: 'CSS3 trouxe animações, gradientes e flexbox/grid em 2011. O estilo Glassmorphism — popularizado em 2020 pelo macOS Big Sur — usa backdrop-filter e transparências para criar interfaces com efeito de vidro fosco.',
-            },
-            {
-              name: 'Lucide React',
-              year: '2021',
-              logo: '🖊️',
-              color: '#f0a500',
-              desc: 'Fork do Feather Icons criado em 2021, Lucide oferece mais de 1.000 ícones SVG consistentes e acessíveis. Cada ícone é um componente React otimizado, com suporte a tamanho, cor e stroke customizáveis.',
-            },
+            { name: 'React', logo: '⚛️' },
+            { name: 'Vite', logo: '⚡' },
+            { name: 'React Router', logo: '🛣️' },
+            { name: 'JavaScript', logo: '🟨' },
+            { name: 'CSS3', logo: '🎨' },
+            { name: 'Lucide React', logo: '🖊️' },
           ].map((tech) => (
-            <div key={tech.name} className="tech-card">
-              <div className="tech-header">
-                <span className="tech-logo">{tech.logo}</span>
-                <div>
-                  <h3 className="tech-name">{tech.name}</h3>
-                  <span className="tech-year">desde {tech.year}</span>
-                </div>
-              </div>
-              <p className="tech-desc">{tech.desc}</p>
-              <div className="tech-bar">
-                <div className="tech-bar-fill" style={{ background: tech.color }} />
-              </div>
+            <div key={tech.name} className="tech-pill">
+              <span>{tech.logo}</span>
+              <span>{tech.name}</span>
             </div>
           ))}
         </div>

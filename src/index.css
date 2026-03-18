@@ -1778,88 +1778,28 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .tech-section { background: transparent; }
 
-.tech-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+.tech-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
 }
-@media (max-width: 900px) { .tech-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .tech-grid { grid-template-columns: 1fr; } }
 
-.tech-card {
-  padding: 24px;
-  border-radius: var(--radius);
+.tech-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 30px;
   background: var(--surface);
   border: 1px solid var(--border);
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  transition: all 0.25s;
-  position: relative;
-  overflow: hidden;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: all 0.2s;
 }
-.tech-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent), var(--accent2));
-  opacity: 0;
-  transition: opacity 0.25s;
-}
-.tech-card:hover {
-  border-color: rgba(240,165,0,0.3);
-  transform: translateY(-3px);
-}
-.tech-card:hover::before { opacity: 1; }
-
-.tech-header {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.tech-logo {
-  font-size: 2rem;
-  width: 52px; height: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: rgba(240,165,0,0.08);
-  border-radius: 12px;
-  border: 1px solid rgba(240,165,0,0.15);
-  flex-shrink: 0;
-}
-
-.tech-name {
-  font-size: 1rem;
-  font-weight: 800;
-  margin-bottom: 2px;
-}
-
-.tech-year {
-  font-size: 0.75rem;
+.tech-pill:hover {
+  border-color: var(--accent);
   color: var(--accent);
-  font-weight: 600;
-}
-
-.tech-desc {
-  font-size: 0.83rem;
-  color: var(--text2);
-  line-height: 1.6;
-  flex: 1;
-}
-
-.tech-bar {
-  height: 3px;
-  background: var(--surface2);
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-.tech-bar-fill {
-  height: 100%;
-  width: 100%;
-  border-radius: 2px;
-  opacity: 0.7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(240,165,0,0.15);
 }
